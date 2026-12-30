@@ -17,7 +17,7 @@ for kit in "${kits[@]}"; do
   files "$source" "$kit" > "$work/theirs"
   if ! gh release view "$kit" --repo "$target" >/dev/null 2>&1; then
     gh release create "$kit" --repo "$target" --title "$kit" \
-      --notes "The \`$kit\` kit, built by [asset-tooling](https://github.com/$source) and replaced in place. Guide: [kits/$kit](https://github.com/$target/blob/main/kits/$kit/README.md)."
+      --notes "The \`$kit\` kit, built by [asset-tooling](https://github.com/$source) and replaced in place. Guide: [kits/$kit](https://github.com/$target/blob/main/kits/$kit/README.md). Licence: [CC BY-SA 4.0, with an extra permission for games](https://github.com/$target#licence)."
   fi
   files "$target" "$kit" > "$work/ours"
   mapfile -t changed < <(comm -23 "$work/theirs" "$work/ours" | cut -d' ' -f1)

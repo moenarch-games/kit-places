@@ -2,7 +2,7 @@
 
 Early steam railway for [Railhead](https://github.com/moenarch-games/railhead) ([#1362](https://github.com/moritzbrantner/asset-tooling/issues/1362)), built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md): an engine and tender, five wagons with their loads, track, signals, stations, bridge parts for one track and for two, tunnel mouths with the walls of their cuttings, five industries, a town and its church, and four trees. It is one rolling release, `railway-kit` (`railway.kit.tar`): 57 pieces on one opaque material. It is built in [asset-tooling](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/railway-kit.md). Nothing in it comes from a third party.
 
-Download: [`railway-kit`](https://github.com/moenarch-games/kit-places/releases/tag/railway-kit)
+Download: [`railway-kit`](https://github.com/moenarch-games/kit-places/releases/tag/railway-kit). Licence: [CC BY-SA 4.0, with an extra permission for games](../../README.md#licence).
 
 ## Style
 

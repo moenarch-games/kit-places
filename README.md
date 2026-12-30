@@ -53,4 +53,14 @@ These kits belong here but have not moved yet. Until then their downloads are in
 
 ## Licence
 
-Not decided yet. Until a licence is named here, please ask before using a kit in your own work.
+The kits in this repository and its releases are under [CC BY-SA 4.0](LICENSE). You may use, change, share and sell them. Credit "moenarch-games" with a link to this repository, say what you changed, and share changed kits under the same licence.
+
+**Extra permission for games and other works:** you may use the kits, changed or not, inside a game, film or other work without putting that work under this licence. Your code, art and other content stay yours. Only the kit files, and your changed versions of them, stay under CC BY-SA 4.0.
+
+Parts made by others keep their own licences; a kit's guide names them. Kits listed under "Moving here" are not covered until they are here.
+
+### Dedication
+
+Given freely, for the glory of God and the good of our neighbour. "Freely you have received; freely give" (Mt 10:8).
+
+We ask that these kits not be used to degrade human dignity or to mock the faith. This is a request, not a condition of the licence.
