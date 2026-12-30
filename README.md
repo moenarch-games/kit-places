@@ -13,6 +13,7 @@ These kits belong here but have not moved yet. Until then their downloads are in
 | `outpost-kit` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/outpost-kit.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/outpost-kit) |
 | `sandstone-kit` | crusader, mmorpg | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/sandstone-kit.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/sandstone-kit) |
 | `siege-castle` | medieval, siege | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/siege-castle.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/siege-castle) |
+| `zoo-scenery` | raid-defense, zoo | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/zoo-scenery.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/zoo-scenery) |
 
 ## Licence
 
