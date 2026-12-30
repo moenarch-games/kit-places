@@ -4,6 +4,14 @@ Buildings, castles and props that several games share.
 
 These kits come from [asset-tooling](https://github.com/moritzbrantner/asset-tooling), where they are still built, and move here with their recipes. A kit that only one game uses lives in that game.
 
+## Here
+
+| Kit | What it is | Download |
+| --- | --- | --- |
+| [`regional-houses`](kits/regional-houses/README.md) | Six houses in three regional styles, with rooms, stairs and attics, and the recipe for more | none yet: build it from the recipe |
+
+`bun install && bun run test` checks the recipes. It needs a checkout of asset-tooling beside this one, or its path in `ASSET_TOOLING`.
+
 ## Moving here
 
 These kits belong here but have not moved yet. Until then their downloads are in asset-tooling.
