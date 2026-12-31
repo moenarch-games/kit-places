@@ -43,7 +43,7 @@ test("the sandstone spec runs the packaged recipe with exactly one module", () =
   const spec = createSandstoneAssetSpec({ part: "roof-8", scriptSha256: "a".repeat(64), outpostSha256: "b".repeat(64), commonSha256: "c".repeat(64), kitSha256: "d".repeat(64), blenderVersion: "5.2.2" });
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, part: "roof-8" } });
   assert.equal(spec.assetId, "sandstone.kit.roof-8");
-  assert.equal(SANDSTONE_RELEASE, "sandstone-kit", "one rolling release, never numbered");
+  assert.equal(SANDSTONE_RELEASE, "sandstone-kit", "the release is named after the kit");
   const halved = createSandstoneAssetSpec({ part: "wall", atlas: "1024", scriptSha256: "a".repeat(64), outpostSha256: "b".repeat(64), commonSha256: "c".repeat(64), kitSha256: "d".repeat(64), blenderVersion: "5.2.2" });
   assert.deepEqual(halved.parameters.arguments, { schemaVersion: 1, part: "wall", atlas: "1024" });
 });

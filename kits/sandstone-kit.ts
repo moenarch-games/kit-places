@@ -28,7 +28,7 @@ export const SANDSTONE_KEY_PREFIX = "sandstone.kit";
 export const SANDSTONE_VARIANT = "default";
 export const SANDSTONE_DESCRIPTOR_SCHEMA = "sandstone-kit-descriptor-v1";
 export const SANDSTONE_DESCRIPTOR_ATTACHMENT = "sandstone-descriptor";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const SANDSTONE_RELEASE = "sandstone-kit";
 export const SANDSTONE_TAR_NAME = "sandstone.kit.tar";
 export const SANDSTONE_GRID = {

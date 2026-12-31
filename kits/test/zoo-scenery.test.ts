@@ -48,7 +48,7 @@ test("the zoo-scenery spec runs the packaged recipe with exactly one piece", () 
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, kind: "tree", variant: "pine" } });
   assert.equal(spec.assetId, "zoo.tree.pine");
   assert.deepEqual([...new Set(ZOO_SCENERY_PIECES.map((p) => zooMeshKey(p.kind)))].sort(), ["arch.mesh", "bench.mesh", "bin.mesh", "bush.mesh", "fence.mesh", "frontage.mesh", "gate.mesh", "grass.mesh", "planter.mesh", "pond.mesh", "rock.mesh", "sign.mesh", "tree.mesh"]);
-  assert.equal(ZOO_RELEASE, "zoo-scenery", "one rolling release, never numbered");
+  assert.equal(ZOO_RELEASE, "zoo-scenery", "the release is named after the kit");
 });
 
 test("the zoo-scenery-descriptor-v3 schema names the descriptor and its keys", async () => {
