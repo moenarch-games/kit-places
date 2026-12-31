@@ -25,7 +25,7 @@ test("a siege castle spec runs the recipe for one atlas with its four helper sou
   const spec = createSiegeSpec({ atlas: "stone", scriptSha256: sha, inputSha256: { common: sha, highlow: sha, lodbake: sha, masonry: sha }, blenderVersion: "5.2.2" });
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, atlas: "stone", edge: 2048, source: null } });
   assert.deepEqual(Object.keys(spec.inputs).sort(), ["common", "highlow", "lodbake", "masonry", "script"]);
-  assert.equal(SIEGE_RELEASE, "siege-castle", "one rolling release, never numbered");
+  assert.equal(SIEGE_RELEASE, "siege-castle", "the release is named after the kit");
 });
 
 test("the recipe builds a verified kit whose pieces are the bodies they stand for", {

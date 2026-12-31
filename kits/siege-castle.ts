@@ -2,7 +2,7 @@
 //   ASSET_TOOLING_BLENDER=<blender> bun kits/siege-castle.ts [--textures full|half]
 // Three external.blender.script@1 runs, one per material (stone, stone-dark, carpentry). Each bakes its pieces high to low onto one
 // atlas and writes them as the nodes of one GLB, which this script splits into one asset per part, its variants the nodes. <directory> becomes
-// the object-store root; the bundle is exported to <directory>/bundle and packed to <directory>/siege-castle.kit.tar. The files of the release are written to assets/kits/siege-castle (kits/publish.sh).
+// the object-store root; the bundle is exported to <directory>/bundle and packed to <directory>/siege-castle.kit.tar. The files of the release are written to assets/kits/siege-castle, from where asset-tooling's scripts/publish-kit.sh publishes them.
 // With ASSET_TOOLING_HIGH_TO_LOW_REVIEW=<dir>, also renders the triptych of a few pieces against their sources.
 import path from "node:path";
 import { mkdir, writeFile } from "node:fs/promises";
@@ -20,7 +20,7 @@ import type { AssetRef } from "asset-tooling/operations.ts";
 export const SIEGE_ATLASES = ["stone", "stone-dark", "carpentry"] as const;
 export type SiegeAtlas = (typeof SIEGE_ATLASES)[number];
 export const SIEGE_KEY_PREFIX = "siege-castle.kit";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const SIEGE_RELEASE = "siege-castle";
 export const SIEGE_TAR_NAME = "siege-castle.kit.tar";
 export const SIEGE_MATERIALS: Record<SiegeAtlas, string> = { stone: "siege-castle-stone", "stone-dark": "siege-castle-stone-dark", carpentry: "siege-castle-carpentry" };

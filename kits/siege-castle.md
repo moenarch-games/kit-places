@@ -2,7 +2,7 @@
 
 The blocks, roofs, gate, banner, trebuchet and ram of Siege, where the player breaks a castle stone by stone ([#1357](https://github.com/moritzbrantner/asset-tooling/issues/1357), for [moenarch-games/siege](https://github.com/moenarch-games/siege)). It is built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md), and in one way unlike the other masonry kits: **every piece is one rigid body**. Siege generates a castle from a seed out of these pieces, simulates each, and draws the same piece where the body is. So the descriptor's boxes are the bodies, and a piece leaves no gap in its body and does not stick out of it, except where only air is outside: a wall's battered foot, its string course and the round face of a tower.
 
-It is a reproducible Blender recipe, [`recipes/siege_castle.py`](recipes/siege_castle.py), in one rolling release, `siege-castle` (`siege-castle.kit.tar`). It is original procedural work with no third-party sources.
+It is a reproducible Blender recipe, [`recipes/siege_castle.py`](recipes/siege_castle.py), released as `siege-castle` (`siege-castle.kit.tar`): the newest build is under that name, and games pin a build that stays, `siege-castle-v<N>`. It is original procedural work with no third-party sources.
 
 ![A castle of limestone, as Siege's camera sees it](siege-castle.jpg)
 

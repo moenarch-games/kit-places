@@ -36,7 +36,7 @@ export const ZOO_SCENERY_PIECES: readonly ZooSceneryPiece[] = [
 ];
 export const ZOO_DESCRIPTOR_SCHEMA = "zoo-scenery-descriptor-v3";
 export const ZOO_DESCRIPTOR_FILE = "zoo-scenery.descriptor.json";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const ZOO_RELEASE = "zoo-scenery";
 const RECIPES = path.join(import.meta.dirname, "recipes");
 export const ZOO_TAR_NAME = "zoo-scenery.tar";
