@@ -2,8 +2,8 @@
 
 Kits that several games share. A model that only one game uses goes into that game's repository instead.
 
-- **A new kit** is committed here with the recipe that builds it, under `kits/<name>/`: a `README.md` as its guide, the recipe and its sources. [asset-tooling](https://github.com/moritzbrantner/asset-tooling) is the tool that runs Blender and writes the bundle; follow its [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md).
+- **A new kit** is `kits/<name>.ts` with its recipes in `kits/recipes/`, a guide `kits/<name>.md` and a test: `kits/README.md` says how one is built and published. [asset-tooling](https://github.com/moritzbrantner/asset-tooling) is the tool that runs Blender and writes the bundle; follow its [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md).
 - **A kit under "Moving here"** in `README.md` still has its recipe in asset-tooling. Fix it there until it has moved.
 - Each kit has one release, named after the kit and replaced in place. The built bundle goes into the release, not into Git.
 - Everything here is public under CC BY-SA 4.0, and that cannot be taken back. Before adding a kit, check that every source allows it, and name other people's parts and their licences in its guide. No raw Mixamo files, nothing paid.
-- No GitHub Pages: asset-tooling's [gallery](https://moritzbrantner.github.io/asset-tooling/) shows the kits.
+- No GitHub Pages. A guide may show one picture of the kit, `kits/<name>.jpg`; other pictures are not committed.
