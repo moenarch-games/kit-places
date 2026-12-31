@@ -2,7 +2,15 @@
 
 Buildings, castles and props that several games share.
 
-These kits come from [asset-tooling](https://github.com/moritzbrantner/asset-tooling), where they are still built, and move here with their recipes. A kit that only one game uses lives in that game.
+A kit that only one game uses lives in that game.
+
+## Kits
+
+| Kit | What it is | Used by | Download |
+| --- | --- | --- | --- |
+| [`siege-castle`](kits/siege-castle.md) | blocks, roofs, gate, banner, trebuchet and ram: a castle that breaks stone by stone | medieval, siege | [files](https://github.com/moenarch-games/kit-places/releases/tag/siege-castle) |
+
+Each release holds the kit as one archive, `<name>.kit.tar`, with its checksum, the description of its pieces (`descriptor.json`) and what it was built from (`lineage.json`). The recipes that build them are in [`kits/`](kits/README.md).
 
 ## Moving here
 
@@ -12,7 +20,6 @@ These kits belong here but have not moved yet. Until then their downloads are in
 | --- | --- | --- | --- |
 | `outpost-kit` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/outpost-kit.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/outpost-kit) |
 | `sandstone-kit` | crusader, mmorpg | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/sandstone-kit.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/sandstone-kit) |
-| `siege-castle` | medieval, siege | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/siege-castle.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/siege-castle) |
 | `zoo-scenery` | raid-defense, zoo | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/zoo-scenery.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/zoo-scenery) |
 
 ## Licence
