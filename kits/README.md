@@ -17,5 +17,5 @@ That builds in `target/kits/<name>`, checks what the kit may cost, and writes th
 ## Publishing it
 
 1. Look at the change in a game that uses the kit, and merge the recipe.
-2. On an up-to-date `main`, run `kits/publish.sh <name>`. It replaces the files of the kit's release.
-3. Move the pins of the games that use it (the table in [`README.md`](../README.md)) in the same sitting. Until then they refuse the new files.
+2. On an up-to-date `main`, run `../asset-tooling/scripts/publish-kit.sh <name>`. It makes the release `<name>-v<N>`, which never changes, and puts the same files into `<name>`, the newest build.
+3. Games pin `<name>-v<N>`. Renovate opens a pull request there that moves the pin; the table in [`README.md`](../README.md) says who uses the kit.
