@@ -8,6 +8,7 @@ A kit that only one game uses lives in that game.
 
 | Kit | What it is | Used by | Download |
 | --- | --- | --- | --- |
+| [`sandstone-kit`](kits/sandstone-kit.md) | modular houses of red sandstone: walls, windows, doors, gables, slate roofs | crusader, mmorpg | [files](https://github.com/moenarch-games/kit-places/releases/tag/sandstone-kit) |
 | [`siege-castle`](kits/siege-castle.md) | blocks, roofs, gate, banner, trebuchet and ram: a castle that breaks stone by stone | medieval, siege | [files](https://github.com/moenarch-games/kit-places/releases/tag/siege-castle) |
 | [`zoo-scenery`](kits/zoo-scenery.md) | toy trees, rocks, fences, a pond and a visitor plaza in flat colours | raid-defense, zoo | [files](https://github.com/moenarch-games/kit-places/releases/tag/zoo-scenery) |
 
@@ -20,7 +21,6 @@ These kits belong here but have not moved yet. Until then their downloads are in
 | Kit | Used by | Guide | Download |
 | --- | --- | --- | --- |
 | `outpost-kit` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/outpost-kit.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/outpost-kit) |
-| `sandstone-kit` | crusader, mmorpg | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/sandstone-kit.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/sandstone-kit) |
 
 ## Licence
 
